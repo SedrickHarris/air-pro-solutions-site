@@ -107,7 +107,7 @@ const acInstallationBase: ServicePage = {
     media: {
       icon: 'refresh',
       image: {
-        src: '/images/services/ac-installation/air-pro-solutions-ac-repair-or-replace-decision-4x3.webp',
+        src: '/images/services/ac-installation/airpro-solutions-ac-repair-or-replace-decision-4x3.webp',
         alt: 'Two outdoor AC condensers on concrete and gravel along the side of a stucco home, an older light gray unit in front and a darker one behind it',
       },
     },
@@ -142,7 +142,7 @@ const acInstallationBase: ServicePage = {
     media: {
       icon: 'clock',
       image: {
-        src: '/images/services/ac-installation/air-pro-solutions-hvac-installation-project-preparation-4x3.webp',
+        src: '/images/services/ac-installation/airpro-solutions-hvac-installation-project-preparation-4x3.webp',
         alt: 'New AC condenser wrapped in cardboard and plastic on a side-yard walkway, next to an empty concrete pad with refrigerant lines and a disconnect on the wall',
       },
     },
@@ -167,7 +167,7 @@ const acInstallationBase: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/ac-installation/air-pro-solutions-new-ac-system-refrigerant-transition-4x3.webp',
+        src: '/images/services/ac-installation/airpro-solutions-new-ac-system-refrigerant-transition-4x3.webp',
         alt: 'New gray AC condenser on a concrete pad beside a stucco wall, with copper refrigerant lines and an electrical disconnect',
       },
     },

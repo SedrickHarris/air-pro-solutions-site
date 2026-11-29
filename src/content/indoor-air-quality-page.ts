@@ -309,7 +309,7 @@ const indoorAirQualityBase: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/indoor-air-quality/air-pro-solutions-hvac-upgrade-replacement-options-equipment-compatibility-4x3.webp',
+        src: '/images/services/indoor-air-quality/airpro-solutions-hvac-upgrade-replacement-options-equipment-compatibility-4x3.webp',
         alt: 'Outdoor condenser on a concrete pad next to an open utility room door showing an indoor air handler and ductwork',
       },
     },
@@ -325,7 +325,7 @@ const indoorAirQualityBase: ServicePage = {
     media: {
       icon: 'dollar',
       image: {
-        src: '/images/services/indoor-air-quality/air-pro-solutions-indoor-air-quality-heat-pump-rebate-eligible-equipment-4x3.webp',
+        src: '/images/services/indoor-air-quality/airpro-solutions-indoor-air-quality-heat-pump-rebate-eligible-equipment-4x3.webp',
         alt: 'Indoor air handler cabinet in a closet with ductwork, a filter slot and two spare air filters leaning against it',
       },
     },
@@ -357,7 +357,7 @@ const indoorAirQualityBase: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/indoor-air-quality/air-pro-solutions-southern-california-indoor-air-quality-coastal-inland-4x3.webp',
+      src: '/images/services/indoor-air-quality/airpro-solutions-southern-california-indoor-air-quality-coastal-inland-4x3.webp',
       alt: 'View over a residential neighborhood of tile-roofed homes surrounded by trees, with an inland valley and mountains beyond',
     },
   },

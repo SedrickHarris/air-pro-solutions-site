@@ -381,7 +381,7 @@ export const heatingRepairPage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/heating-repair/air-pro-solutions-southern-california-coastal-inland-heating-conditions-4x3.webp',
+      src: '/images/services/heating-repair/airpro-solutions-southern-california-coastal-inland-heating-conditions-4x3.webp',
       alt: 'Hillside view over a valley neighborhood with dry foothills and mountains in warm evening light',
     },
   },
@@ -394,7 +394,7 @@ export const heatingRepairPage: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/heating-repair/air-pro-solutions-r410a-heat-pump-repair-existing-equipment-4x3.webp',
+        src: '/images/services/heating-repair/airpro-solutions-r410a-heat-pump-repair-existing-equipment-4x3.webp',
         alt: 'Older outdoor condenser with a rusted fan grille on a concrete pad beside a stucco wall, with refrigerant lines running into the house',
       },
     },
@@ -406,7 +406,7 @@ export const heatingRepairPage: ServicePage = {
     media: {
       icon: 'refresh',
       image: {
-        src: '/images/services/heating-repair/air-pro-solutions-heating-repair-replacement-furnace-evaluation-4x3.webp',
+        src: '/images/services/heating-repair/airpro-solutions-heating-repair-replacement-furnace-evaluation-4x3.webp',
         alt: 'Older gas furnace in a utility closet with a metal flue and ductwork, a water heater behind it, and shelves of papers and boxes beside it',
       },
     },

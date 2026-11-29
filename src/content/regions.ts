@@ -25,7 +25,7 @@ export const regions: Region[] = regionData.map((r) => ({
   slug: r.slug,
   name: r.name,
   image: {
-    src: `/images/locations/${r.slug}/air-pro-solutions-hvac-service-area-map-${r.slug}-ca.webp`,
+    src: `/images/locations/${r.slug}/airpro-solutions-hvac-service-area-map-${r.slug}-ca.webp`,
     alt: `Map showing the ${r.name} service area`,
   },
   cities: r.cityNames.map(citySlug),

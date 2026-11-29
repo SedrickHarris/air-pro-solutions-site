@@ -55,7 +55,7 @@ for (const f of walk(path.join(root, 'src'))) {
   }
 }
 for (const slug of ['los-angeles-county', 'south-bay', 'orange-county', 'inland-empire']) {
-  found.add(`/images/locations/${slug}/air-pro-solutions-hvac-service-area-map-${slug}-ca.webp`);
+  found.add(`/images/locations/${slug}/airpro-solutions-hvac-service-area-map-${slug}-ca.webp`);
 }
 
 const manifest = {};

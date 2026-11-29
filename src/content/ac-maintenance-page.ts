@@ -387,7 +387,7 @@ export const acMaintenancePage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/ac-maintenance/air-pro-solutions-southern-california-coastal-inland-hvac-climate-4x3.webp',
+      src: '/images/services/ac-maintenance/airpro-solutions-southern-california-coastal-inland-hvac-climate-4x3.webp',
       alt: 'View from a hillside over a coastal Southern California city, with the Pacific Ocean on the left and dry mountains on the right',
     },
   },
@@ -396,7 +396,7 @@ export const acMaintenancePage: ServicePage = {
     media: {
       icon: 'dollar',
       image: {
-        src: '/images/services/ac-maintenance/air-pro-solutions-hvac-rebates-qualifying-equipment-upgrade-4x3.webp',
+        src: '/images/services/ac-maintenance/airpro-solutions-hvac-rebates-qualifying-equipment-upgrade-4x3.webp',
         alt: 'Newer gray AC condenser with copper lines in the foreground and an older unit sitting at an angle behind it beside a stucco home',
       },
     },
