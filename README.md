@@ -1,7 +1,7 @@
 # AIRPRO SOLUTIONS — Website
 
 HVAC company site for AIRPRO SOLUTIONS (Los Angeles County, South Bay,
-Orange County, and the Inland Empire, CA). Built by Sirius Systems.
+Orange County, and the Inland Empire, CA). Built by Sirius Systems Digital Marketing (info@siriussys.io).
 
 ## Stack
 
@@ -15,6 +15,12 @@ Orange County, and the Inland Empire, CA). Built by Sirius Systems.
 npm install
 npm run dev        # local dev server
 npm run build       # static export to /out
+```
+
+Once per clone, enable the repo's git hooks. The `commit-msg` hook in `.githooks/` strips AI tool attribution lines from commit messages:
+
+```bash
+git config core.hooksPath .githooks
 ```
 
 ## Project conventions

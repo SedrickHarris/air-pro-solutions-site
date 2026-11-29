@@ -2,6 +2,10 @@
   "name": "air-pro-solutions-site",
   "version": "0.1.0",
   "private": true,
+  "author": {
+    "name": "Sirius Systems Digital Marketing",
+    "email": "info@siriussys.io"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "npm run check:form-env && npm run check:nearby && npm run check:featured-cities && npm run check:hub-links && next build && npm run check:sitemap && npm run postbuild:fonts && npm run check:hero-captions",

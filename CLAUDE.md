@@ -1,7 +1,7 @@
 # AIRPRO SOLUTIONS - Site Build
 
 HVAC company site for AIRPRO SOLUTIONS, serving LA County, South Bay,
-Orange County, and the Inland Empire, CA. Built by Sirius Systems.
+Orange County, and the Inland Empire, CA. Built by Sirius Systems Digital Marketing (info@siriussys.io).
 Stack: Next.js (App Router, static export) + GitHub + Cloudflare Pages.
 
 ## Hard rules (never violate these)
@@ -22,6 +22,9 @@ Stack: Next.js (App Router, static export) + GitHub + Cloudflare Pages.
   neighborhood/ZIP detail, audience-specific value props - not a template
   with the city or audience name swapped in. If a page's unique content is
   thin, that's a signal to either enrich it or not build it yet.
+- Commit attribution: end every commit message with
+  'Co-Authored-By: Sirius Systems Digital Marketing <info@siriussys.io>'. Never add Claude, Anthropic, or Claude Code
+  co-author, 'Generated with', or session-link lines to commits or pull request descriptions.
 
 ## Brand reference
 

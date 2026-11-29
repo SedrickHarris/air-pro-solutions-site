@@ -1,0 +1,11 @@
+#!/bin/sh
+# Strips AI tool attribution lines from commit messages. See CLAUDE.md "Hard rules".
+# Enable once per clone: git config core.hooksPath .githooks
+tmp="$1.tmp"
+grep -viE 'Co-Authored-By:.*(Claude|anthropic)|Generated with .*Claude|Claude-Session:' "$1" > "$tmp"
+# grep exits 1 when no lines are left; only 2 or higher is a real error.
+if [ $? -gt 1 ]; then
+  rm -f "$tmp"
+  exit 1
+fi
+mv "$tmp" "$1"
