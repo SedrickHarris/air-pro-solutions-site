@@ -174,7 +174,7 @@ const furnaceBase: ServicePage = {
     media: {
       icon: 'furnace',
       image: {
-        src: '/images/services/furnace-installation/air-pro-solutions-furnace-and-hvac-system-compatibility-check-4x3.webp',
+        src: '/images/services/furnace-installation/airpro-solutions-furnace-and-hvac-system-compatibility-check-4x3.webp',
         alt: 'Gas furnace with a metal flue, a coil cabinet above it, refrigerant lines and sheet-metal ductwork in a utility closet',
       },
     },
@@ -417,7 +417,7 @@ export const furnaceInstallationPage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/furnace-installation/air-pro-solutions-southern-california-coastal-inland-furnace-installation-context-4x3.webp',
+      src: '/images/services/furnace-installation/airpro-solutions-southern-california-coastal-inland-furnace-installation-context-4x3.webp',
       alt: 'Open doorway with a hillside neighborhood and the coast in view on the left, and a furnace and filter cabinet in a closet on the right',
     },
   },

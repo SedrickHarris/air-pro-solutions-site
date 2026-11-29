@@ -45,7 +45,7 @@ export type MatrixContent = {
 // and the adopted code edition. Do not reintroduce them without a source.
 const acRepairTorrance: MatrixContent = {
   heroImage: {
-    src: '/images/service-location/hvac-services-torrance-ca/hero/air-pro-solutions-torrance-ca-hvac-service-area-home-condenser-4x3.webp',
+    src: '/images/service-location/hvac-services-torrance-ca/hero/airpro-solutions-torrance-ca-hvac-service-area-home-condenser-4x3.webp',
     alt: 'Outdoor AC condenser on a concrete pad beside a stucco home with a tree and drought-tolerant landscaping in Torrance, CA',
   },
   heroCaption: 'Residential AC repair in Torrance, CA',

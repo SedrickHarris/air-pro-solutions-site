@@ -34,7 +34,7 @@ export const commercialHero = {
   // descriptive and makes no job-specific claim. TODO(data): swap in a real project photo and
   // verified caption when one exists.
   image: {
-    src: '/images/services/commercial-hub/hero/air-pro-solutions-commercial-hvac-services-southern-california-4x3.webp',
+    src: '/images/services/commercial-hub/hero/airpro-solutions-commercial-hvac-services-southern-california-4x3.webp',
     alt: 'Two-story commercial office building with rooftop package HVAC units, a parking lot, and landscaping in Southern California',
   },
   photoCaption: { title: 'Commercial HVAC', detail: 'for Southern California' },

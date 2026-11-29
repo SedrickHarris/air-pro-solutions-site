@@ -441,7 +441,7 @@ export const ductworkPage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/ductwork/air-pro-solutions-southern-california-ductwork-coastal-inland-home-comfort-4x3.webp',
+      src: '/images/services/ductwork/airpro-solutions-southern-california-ductwork-coastal-inland-home-comfort-4x3.webp',
       alt: 'Cutaway of a home showing insulated ductwork in the attic above a living room on the left and a bedroom on the right, with hills in the windows',
     },
   },
@@ -450,7 +450,7 @@ export const ductworkPage: ServicePage = {
     media: {
       icon: 'dollar',
       image: {
-        src: '/images/services/ductwork/air-pro-solutions-heat-pump-rebate-eligible-equipment-upgrade-4x3.webp',
+        src: '/images/services/ductwork/airpro-solutions-heat-pump-rebate-eligible-equipment-upgrade-4x3.webp',
         alt: 'Gray outdoor condenser on a concrete pad beside a stucco home, with insulated refrigerant lines, a disconnect box and desert landscaping alongside',
       },
     },

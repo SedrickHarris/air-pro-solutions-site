@@ -421,7 +421,7 @@ export const emergencyHvacPage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/emergency-hvac-repair/air-pro-solutions-southern-california-coastal-inland-emergency-hvac-4x3.webp',
+      src: '/images/services/emergency-hvac-repair/airpro-solutions-southern-california-coastal-inland-emergency-hvac-4x3.webp',
       alt: 'Residential street of stucco homes with palm trees and dry hills in the background under a clear sky',
     },
   },
@@ -430,7 +430,7 @@ export const emergencyHvacPage: ServicePage = {
     media: {
       icon: 'clock',
       image: {
-        src: '/images/services/emergency-hvac-repair/air-pro-solutions-hvac-service-availability-evening-4x3.webp',
+        src: '/images/services/emergency-hvac-repair/airpro-solutions-hvac-service-availability-evening-4x3.webp',
         alt: 'Quiet residential street at dusk with stucco homes, palm trees and lit windows',
       },
     },
@@ -440,7 +440,7 @@ export const emergencyHvacPage: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/emergency-hvac-repair/air-pro-solutions-r410a-ac-repair-existing-system-4x3.webp',
+        src: '/images/services/emergency-hvac-repair/airpro-solutions-r410a-ac-repair-existing-system-4x3.webp',
         alt: 'Older outdoor AC condenser with a rusted fan grille on a concrete pad between a stucco wall and garden plants',
       },
     },
@@ -448,7 +448,7 @@ export const emergencyHvacPage: ServicePage = {
     sources: [emergencyHvacSource('frequent-questions-phasedown')],
   },
   heroImage: {
-    src: '/images/services/emergency-hvac-repair/air-pro-solutions-emergency-hvac-repair-home-at-dusk-hero-4x3.webp',
+    src: '/images/services/emergency-hvac-repair/airpro-solutions-emergency-hvac-repair-home-at-dusk-hero-4x3.webp',
     alt: 'Outdoor AC condenser beside a stucco home at dusk, with warm lights on inside the house',
   },
   heroCaption: { title: 'Emergency HVAC', text: 'repair with 24/7 dispatch' },

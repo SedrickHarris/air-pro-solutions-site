@@ -454,7 +454,7 @@ export const heatPumpServicesPage: ServicePage = {
   regionMedia: {
     icon: 'pin',
     image: {
-      src: '/images/services/heat-pump/air-pro-solutions-southern-california-heat-pump-coastal-inland-seasonal-conditions-4x3.webp',
+      src: '/images/services/heat-pump/airpro-solutions-southern-california-heat-pump-coastal-inland-seasonal-conditions-4x3.webp',
       alt: 'Aerial view of a wooded ridge between a coastal strip with the ocean and an inland valley with homes and mountains',
     },
   },
@@ -463,7 +463,7 @@ export const heatPumpServicesPage: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/heat-pump/air-pro-solutions-heat-pump-refrigerant-transition-equipment-compatibility-4x3.webp',
+        src: '/images/services/heat-pump/airpro-solutions-heat-pump-refrigerant-transition-equipment-compatibility-4x3.webp',
         alt: 'Outdoor condenser on a concrete pad beside an open utility room door showing an indoor air handler and ductwork',
       },
     },
@@ -475,7 +475,7 @@ export const heatPumpServicesPage: ServicePage = {
     media: {
       icon: 'doc-check',
       image: {
-        src: '/images/services/heat-pump/air-pro-solutions-hvac-replacement-warranty-document-review-4x3.webp',
+        src: '/images/services/heat-pump/airpro-solutions-hvac-replacement-warranty-document-review-4x3.webp',
         alt: 'Open folder of paperwork on a wooden table beside a small digital display, reading glasses and a pen',
       },
     },

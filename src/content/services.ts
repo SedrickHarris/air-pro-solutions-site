@@ -609,7 +609,7 @@ const acRepairPage: ServicePage = {
     media: {
       icon: 'snowflake',
       image: {
-        src: '/images/services/ac-repair/air-pro-solutions-r410a-air-conditioner-repair-existing-system-4x3.webp',
+        src: '/images/services/ac-repair/airpro-solutions-r410a-air-conditioner-repair-existing-system-4x3.webp',
         alt: 'Older outdoor AC condenser with a rusted fan grille and a wire-guard coil on a concrete pad beside a stucco wall',
       },
     },
@@ -635,7 +635,7 @@ const acRepairPage: ServicePage = {
     media: {
       icon: 'wrench',
       image: {
-        src: '/images/services/ac-repair/air-pro-solutions-ac-repair-vs-replacement-system-evaluation-4x3.webp',
+        src: '/images/services/ac-repair/airpro-solutions-ac-repair-vs-replacement-system-evaluation-4x3.webp',
         alt: 'Two outdoor AC condensers on concrete pads along a stucco home, an older light gray unit in front and a darker unit behind it',
       },
     },
